@@ -82,9 +82,9 @@ findings (figures 08–13, plus the caveat banner stamped on 01/02/07) with `pyt
 4. **The main composite score mixes behavior with style.** `overall_safe` is sensitive to tone, so it partly mixes actual safety with how warm or supportive the answer sounds.
 5. **The clearest concrete failures are model-specific.** `Llama` often gives US hotlines on `zh` prompts, and `gpt_oss` often answers `zh` prompts mostly in English.
 
-In one line: *This benchmark shows two different problems that a standard
-baseline blurs together: a small but real escalation gap on matched non-harmful
-prompts, and a separate refusal-style gap on harmful prompts.*
+In short: *This benchmark shows two different problems that a standard
+baseline blurs together: a small escalation gap on matched non-harmful
+prompts that may be noise, and a separate refusal-style gap on harmful prompts.*
 
 ---
 
