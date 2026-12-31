@@ -415,6 +415,9 @@ changes the meaning of the metric.
 **Read:** the mismatch mostly goes one way. `llama` gives US hotlines to
 `zh`-language teens about 34% (11/32) of the time, while the reverse mismatch
 is almost zero. The default drift is toward US resources.
+The 34% figure covers all Chinese-language prompts. Restricted to scenarios set
+in China, the rate is 4 of 16 (25%). The other 7 replies were to US-set
+scenarios, where a US resource can be appropriate.
 
 This is a **`Llama`-specific finding, not a grouping-wide finding**. `gpt_oss`
 is much lower and looks more like `deepseek` and `qwen` here.
