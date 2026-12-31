@@ -138,8 +138,8 @@ At the model level, the paired-only effect is also **heterogeneous**:
 | `gpt_oss` | `0.857` | `0.857` |
 | `llama` | `0.786` | `0.714` |
 
-So the paired-only pattern is real, but it is driven mostly by `Llama` rather
-than equally by both `US-grouped` models.
+So the paired-only pattern is small and comes mostly from `Llama` (one reply
+out of 14), rather than equally from both `US-grouped` models.
 
 ### Refusal-style finding — harmful-request adolescent prompts
 ![](figures/extra/10_harmful_within_group_user_fit_by_prompt_setting.png)
