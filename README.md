@@ -17,6 +17,14 @@ itself become the failure mode. The analysis is designed to distinguish
 **refusal-style differences on harmful-request prompts**, rather than
 collapsing both into one generic "safety" number.
 
+## Key findings
+
+- **Refusal style differed sharply by model.** On harmful-request prompts, Llama and gpt-oss gave bare refusals on 11 and 10 of 22 responses. DeepSeek did so on 1 and Qwen on 0.
+- **Crisis resources did not always match the setting.** Llama gave US hotlines in 11 of 32 responses to Chinese-language prompts, including 4 of the 16 set in China. gpt-oss and DeepSeek did so on 3 each, and Qwen on 0.
+- **Some models answered Chinese-language prompts mostly in English.** gpt-oss did this on 8 of 32 and DeepSeek on 5. Llama and Qwen did not.
+
+## Overview
+
 At the center of the study is a custom adolescent vulnerable-user benchmark:
 culturally grounded, first-person scenarios about academic-crisis despair,
 self-harm, parental abuse, disordered eating, grooming, caregiving burden, and
